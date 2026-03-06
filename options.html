@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ayarlar - UltraBlock</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f0f2f5; }
+    .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; }
+    textarea { width: 100%; height: 100px; margin-bottom: 10px; border: 1px solid #ccc; padding: 10px; }
+    h2 { color: #1a73e8; }
+    button { background: #1a73e8; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>⚙️ Özel Listelerim</h2>
+    
+    <label><strong>Beyaz Liste (İzin Verilenler - Her satıra bir domain):</strong></label>
+    <textarea id="whitelistInput" placeholder="example.com"></textarea>
+
+    <label><strong>Kara Liste (Ekstra Engelle - Her satıra bir domain):</strong></label>
+    <textarea id="blacklistInput" placeholder="reklamci.com"></textarea>
+
+    <button id="saveBtn">Ayarları Kaydet</button>
+    <p id="msg"></p>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

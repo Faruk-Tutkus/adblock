@@ -1,0 +1,67 @@
+body {
+  width: 250px; /* Biraz daha genişlettik */
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 15px;
+}
+
+.card {
+  text-align: left;
+}
+
+h3 {
+  margin: 0 0 10px 0;
+  color: #202124;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.site-info {
+  margin-bottom: 15px;
+  color: #5f6368;
+  font-weight: bold;
+}
+
+.toggle-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Buton Tasarımlarını Güncelledik */
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #3c4043; /* Yazı rengi artık koyu gri/siyah */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background-color: #f1f3f4;
+}
+
+.btn-link {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: none;
+  color: #1a73e8; /* Mavi link rengi */
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #dadce0;
+  margin: 10px 0;
+}
