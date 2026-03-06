@@ -1,21 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>YouTube Cleaner</title>
-<style>
-body{
-font-family:Arial;
-width:200px;
-text-align:center;
-padding:20px;
-}
-</style>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
 </head>
 <body>
+  <div class="card">
+    <h3>🛡️ UltraBlock Pro</h3>
+    <div class="site-info">
+      <small id="currentDomain">Alan adı belirleniyor...</small>
+    </div>
+    
+    <div class="toggle-container">
+      <label>Bu Sitede Aktif:</label>
+      <input type="checkbox" id="siteToggle" checked>
+    </div>
 
-<h3>YouTube Cleaner</h3>
-<p>Ad elements will be hidden automatically.</p>
-
+    <button id="globalToggle" class="btn">Genel Korumayı Duraklat</button>
+    <hr>
+    <button id="openOptions" class="btn-link">Kara/Beyaz Listeleri Düzenle</button>
+  </div>
+  <script src="popup.js"></script>
 </body>
 </html>
